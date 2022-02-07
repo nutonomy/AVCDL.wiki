@@ -8,7 +8,7 @@ The goals of the **AVCDL** are:
 * provide processes necessary to ensuring the security of the vehicle
 * support compliance with **ISO 21434**
 * support compliance with **UNECE R155, R156, R157**
-* support tailoring in line with **ISO 21434**
+* support compliance with **ISO 26262**
 
 ## Materials
 
